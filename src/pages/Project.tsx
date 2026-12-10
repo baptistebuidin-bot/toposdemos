@@ -14,23 +14,13 @@ export function Project() {
       </section>
 
       <section className="section" aria-labelledby="project-origins">
-        <div className="container split">
-          <div>
-            <h2 className="section-title" id="project-origins">
-              {project.origins.title}
-            </h2>
-            {project.origins.paragraphs.map((paragraph, i) => (
-              <p key={i}>{paragraph}</p>
-            ))}
-          </div>
-          <div>
-            <h2 className="section-title">{project.actors.title}</h2>
-            <p className="lede">{project.actors.body}</p>
-            <div className="split__aside">
-              <p>{project.approach.interdisciplinarity}</p>
-              <p>{project.approach.europe}</p>
-            </div>
-          </div>
+        <div className="container-narrow">
+          <h2 className="section-title" id="project-origins">
+            {project.origins.title}
+          </h2>
+          {project.origins.paragraphs.map((paragraph, i) => (
+            <p key={i}>{paragraph}</p>
+          ))}
         </div>
       </section>
 
@@ -50,12 +40,6 @@ export function Project() {
             </div>
           </div>
           <p className="concept-relationship">{project.concepts.relationship}</p>
-        </div>
-      </section>
-
-      <section className="section section--band section--tight">
-        <div className="container-narrow">
-          <blockquote className="quote-block">{project.critical.quote}</blockquote>
         </div>
       </section>
 

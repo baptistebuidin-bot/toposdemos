@@ -78,31 +78,19 @@ export function Activities() {
             <span>{activities.conference2026.venue}</span>
           </div>
           <h2 id="conference-title">{activities.conference2026.title}</h2>
-          <div className="split">
-            <div>
-              {activities.conference2026.paragraphs.map((paragraph, i) => (
-                <p key={i}>{paragraph}</p>
-              ))}
-              <div className="pdf-links">
-                {activities.conference2026.links.map((link) => (
-                  <PdfLink key={link.resource} label={link.label} resource={link.resource} />
-                ))}
-              </div>
-            </div>
-            <div>
-              <div className="organiser">
-                <h3>
-                  {activities.conference2026.keynote.label} — {activities.conference2026.keynote.name}
-                </h3>
-                <p className="organiser__loc">{activities.conference2026.keynote.topic}</p>
-                <p>{activities.conference2026.keynote.bio}</p>
-              </div>
-            </div>
+          {activities.conference2026.paragraphs.map((paragraph, i) => (
+            <p key={i} style={{ maxWidth: '46rem' }}>
+              {paragraph}
+            </p>
+          ))}
+          <div className="pdf-links">
+            {activities.conference2026.links.map((link) => (
+              <PdfLink key={link.resource} label={link.label} resource={link.resource} />
+            ))}
           </div>
-          <h3 className="subhead">
-            {activities.conference2026.panel.label}
-          </h3>
-          <p>{activities.conference2026.panel.intro}</p>
+
+          <h3 className="subhead">{activities.conference2026.panel.label}</h3>
+          <p style={{ maxWidth: '46rem' }}>{activities.conference2026.panel.intro}</p>
           <div className="people-grid">
             {activities.conference2026.panel.members.map((member) => (
               <div className="person" key={member.name}>
@@ -129,27 +117,15 @@ export function Activities() {
             <span>{activities.symposium2026.venue}</span>
           </div>
           <h2 id="symposium-title">{activities.symposium2026.title}</h2>
-          <div className="split">
-            <div>
-              {activities.symposium2026.paragraphs.map((paragraph, i) => (
-                <p key={i}>{paragraph}</p>
-              ))}
-              {activities.symposium2026.extras.map((extra, i) => (
-                <p key={i}>{extra}</p>
-              ))}
-              <div className="pdf-links">
-                {activities.symposium2026.links.map((link) => (
-                  <PdfLink key={link.resource} label={link.label} resource={link.resource} />
-                ))}
-              </div>
-            </div>
-            <aside>
-              <Figure
-                src={images.tinosEngraving}
-                alt={activities.tinosCaption}
-                caption={activities.tinosCaption}
-              />
-            </aside>
+          {activities.symposium2026.paragraphs.map((paragraph, i) => (
+            <p key={i} style={{ maxWidth: '46rem' }}>
+              {paragraph}
+            </p>
+          ))}
+          <div className="pdf-links">
+            {activities.symposium2026.links.map((link) => (
+              <PdfLink key={link.resource} label={link.label} resource={link.resource} />
+            ))}
           </div>
 
           <h3 className="subhead">{activities.symposium2026.day1Title}</h3>

@@ -80,14 +80,6 @@ export const fr: Dictionary = {
       primaryCta: 'Découvrir le programme',
       secondaryCta: 'Activités & événements',
     },
-    programme: {
-      title: 'Un programme de recherche international et interdisciplinaire',
-      paragraphs: [
-        'Porté conjointement par l’Université Panteion de sciences sociales et politiques (Athènes) et Protagoras, laboratoire de recherche en communication politique et publique affilié à l’IHECS (Bruxelles), Topos & Demos analyse les articulations entre le topos — le lieu — et le demos — la communauté locale — dans les politiques de communication territoriale.',
-        'Le programme examine la manière dont les institutions publiques, les médias, les acteurs privés, les organisations citoyennes et les habitants définissent, mettent en récit ou contestent les territoires, et les effets de ces dynamiques sur les identités locales, le débat public et le développement territorial. Il s’appuie sur une démarche comparative et pluridisciplinaire, ancrée dans les contextes européens et méditerranéens.',
-      ],
-      linkLabel: 'Présentation complète du projet',
-    },
     axes: {
       title: 'Quatre axes de recherche',
       lead:
@@ -187,21 +179,7 @@ export const fr: Dictionary = {
       relationship:
         'Topos & Demos étudie l’articulation de ces deux termes : la manière dont la communication territoriale relie — ou sépare — les lieux et celles et ceux qui les habitent.',
     },
-    actors: {
-      title: 'Qui fabrique et conteste les territoires ?',
-      body:
-        'Le programme examine comment les institutions publiques, les médias, les acteurs privés, les organisations citoyennes et les habitants définissent, mettent en récit et contestent les territoires. Il s’intéresse également aux effets de ces dynamiques sur les identités locales, le débat public et le développement territorial.',
-    },
-    approach: {
-      title: 'Une démarche interdisciplinaire et comparative',
-      interdisciplinarity:
-        'Au-delà des spécialistes de la communication et des études médiatiques, le programme mobilise les géographes, les sociologues, les économistes et les politologues. Le premier séminaire a confirmé la nécessité d’une approche transdisciplinaire pour saisir la diversité des outils, des stratégies et des pratiques de la communication territoriale.',
-      europe:
-        'Le programme repose sur l’analyse des pratiques existantes au sein de l’Union européenne, à partir d’études de cas concrètes. Les contextes grec et méditerranéen en constituent le terrain initial ; les prochaines étapes visent à élargir la comparaison à d’autres territoires européens, urbains et ruraux, ces problématiques s’y révélant tout aussi présentes.',
-    },
     critical: {
-      quote:
-        'Topos & Demos n’est ni un projet de marketing territorial ni une initiative de place branding : il s’agit d’interroger ces pratiques, leurs effets politiques et leurs conditions de légitimité.',
       body:
         'Le programme adopte une posture critique à l’égard des discours politiques, sociaux et médiatiques sur le territoire, ainsi que des pratiques de participation et de marketing territorial. Il analyse les tensions entre les récits institutionnels des territoires et les identités territoriales vécues, et éclaire les controverses que ces récits provoquent.',
     },
@@ -287,18 +265,15 @@ export const fr: Dictionary = {
       paragraphs: [
         'Cette conférence vise à prolonger la discussion intellectuelle du programme à travers un dialogue international et pluridisciplinaire, croisant les approches institutionnelles, culturelles et médiatiques.',
       ],
-      keynote: {
-        label: 'Keynote',
-        name: 'Pascal Chabot',
-        bio: 'Philosophe belge, ancien chercheur FNRS, lauréat du Grand Prix de Philosophie de l’Académie royale de Belgique.',
-        topic:
-          'Son intervention propose une réflexion structurante autour du couple Topos & Demos, en interrogeant les tensions contemporaines entre enracinement territorial, accélération technologique et recompositions du lien politique.',
-      },
       panel: {
         label: 'Panel international — Perspectives internationales sur Topos & Demos',
         intro:
           'Un échange pluridisciplinaire visant à croiser les approches institutionnelles, culturelles et médiatiques.',
         members: [
+          {
+            name: 'Pascal Chabot',
+            affiliation: 'Conférencier inaugural — Philosophe belge, ancien chercheur FNRS, lauréat du Grand Prix de Philosophie de l’Académie royale de Belgique.',
+          },
           {
             name: 'Jimmy Jamar',
             affiliation:
@@ -338,7 +313,7 @@ export const fr: Dictionary = {
       venue: 'Chora, Tinos — Musée de la marbrerie, Pyrgos (Tinos)',
       title: 'Colloque international',
       paragraphs: [
-        'Ce colloque est conçu comme un événement de recherche reliant les discussions académiques aux contextes locaux et aux réalités territoriales. Les sessions alternent avec des visites de terrain et un dialogue avec des acteurs locaux, moments essentiels du programme.',
+        'Ce colloque est conçu comme un événement de recherche reliant les discussions académiques aux contextes locaux et aux réalités territoriales.',
       ],
       day1Title: '20 mai 2026 · Chora',
       day1Sessions: [
@@ -370,16 +345,9 @@ export const fr: Dictionary = {
             'Artemis Argyri (Université Panteion) · Dimitris Gkartzonis (Université Panteion) · Vasia Tsotsou (Université Panteion) · Dimitris V. Vagianos (Université Panteion) · Angeliki Alipranti (Université Panteion)',
         },
       ],
-      extras: [
-        'Visite guidée de l’église Panagia Evangelistria (Chora, 20 mai).',
-        'Visite guidée du Musée de la marbrerie, avec le soutien de la Fondation culturelle Piraeus (Pyrgos, 21 mai).',
-        'Déjeuner à la coopérative Platia (Pyrgos, 21 mai).',
-        'Dialogue avec des acteurs locaux (Pyrgos, 21 mai).',
-      ],
       links: [{ label: 'Programme du colloque (PDF)', resource: 'symposium2026Programme' }],
     },
     athensCaption: 'Gravure d’après la couverture du programme — journée du 21 mai 2026 (Pyrgos, Tinos).',
-    tinosCaption: 'Gravure d’après la couverture du programme — journée du 20 mai 2026 (Chora, Tinos).',
   },
   partners: {
     title: 'Partenaires & contributeurs',
@@ -406,8 +374,6 @@ export const fr: Dictionary = {
         logo: 'protagoras',
       },
     ],
-    hierarchyNote:
-      'Le rôle de chaque organisation reflète les mentions et les remerciements publiés dans les documents officiels du programme (rapport de synthèse 2025 et programmes 2026). Les chercheuses et chercheurs qui ont contribué aux événements sont présentés dans la section « Contributeurs », distincte des partenariats institutionnels.',
     institutionalPartnersTitle: 'Partenaires institutionnels et académiques',
     institutionalPartners: [
       { siteKey: 'oif', name: 'Organisation internationale de la Francophonie', note: 'Soutien de la conférence 2026' },

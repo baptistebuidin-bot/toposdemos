@@ -127,11 +127,6 @@ export interface Dictionary {
       primaryCta: string;
       secondaryCta: string;
     };
-    programme: {
-      title: string;
-      paragraphs: string[];
-      linkLabel: string;
-    };
     axes: {
       title: string;
       lead: string;
@@ -163,17 +158,7 @@ export interface Dictionary {
       demos: { term: string; definition: string };
       relationship: string;
     };
-    actors: {
-      title: string;
-      body: string;
-    };
-    approach: {
-      title: string;
-      interdisciplinarity: string;
-      europe: string;
-    };
     critical: {
-      quote: string;
       body: string;
     };
     axes: {
@@ -207,7 +192,6 @@ export interface Dictionary {
       venue: string;
       title: string;
       paragraphs: string[];
-      keynote: { label: string; name: string; bio: string; topic: string };
       panel: { label: string; intro: string; members: PersonEntry[] };
       chairs: { label: string; names: string };
       acknowledgments: { label: string; body: string };
@@ -223,11 +207,9 @@ export interface Dictionary {
       day1Sessions: SessionBlock[];
       day2Title: string;
       day2Sessions: SessionBlock[];
-      extras: string[];
       links: EventLink[];
     };
     athensCaption: string;
-    tinosCaption: string;
   };
   partners: {
     title: string;
@@ -241,7 +223,6 @@ export interface Dictionary {
       siteKey: string;
       logo: 'panteion' | 'protagoras';
     }[];
-    hierarchyNote: string;
     institutionalPartnersTitle: string;
     institutionalPartners: PartnerOrg[];
     supportersTitle: string;

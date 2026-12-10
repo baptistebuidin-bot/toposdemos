@@ -425,6 +425,21 @@ img {
   color: var(--muted);
 }
 
+/* ─── Hero photo ───────────────────────────────────────────────────────── */
+
+.hero-photo {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  display: block;
+  border: 1px solid var(--line);
+  background: var(--white);
+}
+
+.hero-photo--empty {
+  background: var(--bg-alt);
+}
+
 /* ─── Axes grid ────────────────────────────────────────────────────────── */
 
 .axes-grid {

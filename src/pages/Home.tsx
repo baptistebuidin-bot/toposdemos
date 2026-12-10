@@ -37,15 +37,16 @@ export function Home() {
               <p className="hero__organisers">Panteion University · Protagoras – IHECS</p>
             </div>
             <aside>
-              <p className="lede">{home.programme.paragraphs[0]}</p>
-              <div className="split__aside">
-                {home.programme.paragraphs.slice(1).map((paragraph, i) => (
-                  <p key={i}>{paragraph}</p>
-                ))}
-                <a className="textlink" href="#/project">
-                  {home.programme.linkLabel}
-                </a>
-              </div>
+              {images.heroPhoto ? (
+                <img
+                  className="hero-photo"
+                  src={images.heroPhoto}
+                  alt={home.hero.caption}
+                  loading="eager"
+                />
+              ) : (
+                <div className="hero-photo hero-photo--empty" role="presentation" />
+              )}
             </aside>
           </div>
         </div>

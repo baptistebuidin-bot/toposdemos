@@ -123,6 +123,12 @@ export const images = {
   athensEngraving: 'images/engraving-athens.jpg',
   tinosEngraving: 'images/engraving-tinos.jpg',
   /**
+   * PLACEHOLDER: homepage hero photo (landscape, 4:3 or 3:2). Drop the file in
+   * /public/images/ (e.g. topos-demos-hero.jpg) and set the path here; until
+   * then a discreet neutral background is displayed instead.
+   */
+  heroPhoto: null as string | null,
+  /**
    * PLACEHOLDER: additional photographs (event photos, campus views, Tinos
    * landscapes) to be added in /public/images/ — the layout degrades
    * gracefully when they are absent.

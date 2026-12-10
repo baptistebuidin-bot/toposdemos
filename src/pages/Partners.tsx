@@ -44,7 +44,6 @@ export function Partners() {
               );
             })}
           </div>
-          <p className="people-note">{partners.hierarchyNote}</p>
         </div>
       </section>
 

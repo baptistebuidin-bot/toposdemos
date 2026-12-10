@@ -80,14 +80,6 @@ export const en: Dictionary = {
       primaryCta: 'Discover the programme',
       secondaryCta: 'Activities & Events',
     },
-    programme: {
-      title: 'An international and interdisciplinary research programme',
-      paragraphs: [
-        'Jointly developed by Panteion University of Social and Political Sciences (Athens) and Protagoras, the research laboratory in political and public communication affiliated with IHECS (Brussels), Topos & Demos analyses the interplay between the topos — place — and the demos — the local community — in territorial communication policies.',
-        'The programme examines how public institutions, media, private actors, civic organisations and residents define, narrate or contest territories, and how these dynamics affect local identities, public debate and territorial development. It adopts a comparative and multidisciplinary approach grounded in European and Mediterranean contexts.',
-      ],
-      linkLabel: 'Read the full project presentation',
-    },
     axes: {
       title: 'Four research axes',
       lead: 'The programme’s current framework is that of the call for contributions for the 2027 Cahier Protagoras.',
@@ -186,21 +178,7 @@ export const en: Dictionary = {
       relationship:
         'Topos & Demos studies the articulation of these two terms: the ways in which territorial communication binds — or separates — places and the people who inhabit them.',
     },
-    actors: {
-      title: 'Who makes and contests territories?',
-      body:
-        'The programme examines how public institutions, media, private actors, civic organisations and residents define, narrate and contest territories. It also investigates the effects of these dynamics on local identities, public debate and territorial development.',
-    },
-    approach: {
-      title: 'An interdisciplinary and comparative approach',
-      interdisciplinarity:
-        'Beyond specialists in communication and media studies, the programme mobilises geographers, sociologists, economists and political scientists. The first seminar confirmed the need for a transdisciplinary approach to grasp the diversity of tools, strategies and practices of territorial communication.',
-      europe:
-        'The programme is based on the analysis of existing practices within the European Union, drawing on concrete case studies. Greek and Mediterranean contexts constitute its initial field; the next stages aim to extend the comparison to other European territories, urban and rural alike, where these issues prove equally present.',
-    },
     critical: {
-      quote:
-        'Topos & Demos is neither a territorial marketing project nor a place-branding initiative: its purpose is to examine such practices, their political effects and their conditions of legitimacy.',
       body:
         'The programme adopts a critical stance towards political, social and media discourses on territory, as well as towards participatory and territorial marketing practices. It analyses the tensions between institutional narratives of territories and lived territorial identities, and sheds light on the controversies these narratives provoke.',
     },
@@ -285,17 +263,14 @@ export const en: Dictionary = {
       paragraphs: [
         'This conference aims to extend the programme’s intellectual discussion through an international, multidisciplinary dialogue bringing together institutional, cultural and media perspectives.',
       ],
-      keynote: {
-        label: 'Keynote',
-        name: 'Pascal Chabot',
-        bio: 'Belgian philosopher, former FNRS researcher, laureate of the Grand Prix de Philosophie of the Royal Academy of Belgium.',
-        topic:
-          'His presentation will offer a structured exploration of the Topos & Demos framework, examining contemporary tensions between territorial roots, technological acceleration and the evolving nature of political bonds.',
-      },
       panel: {
         label: 'International panel — International perspectives on Topos & Demos',
         intro: 'A multidisciplinary exchange aimed at bringing together institutional, cultural and media perspectives.',
         members: [
+          {
+            name: 'Pascal Chabot',
+            affiliation: 'Keynote speaker — Belgian philosopher, former FNRS researcher, laureate of the Grand Prix de Philosophie of the Royal Academy of Belgium.',
+          },
           {
             name: 'Jimmy Jamar',
             affiliation:
@@ -335,7 +310,7 @@ export const en: Dictionary = {
       venue: 'Chora, Tinos — Museum of Marble Crafts, Pyrgos (Tinos)',
       title: 'International symposium',
       paragraphs: [
-        'The symposium is conceived as a research event connecting academic discussions with local contexts and territorial realities. Sessions alternate with field visits and a dialogue with local actors, both essential components of the programme.',
+        'The symposium is conceived as a research event connecting academic discussions with local contexts and territorial realities.',
       ],
       day1Title: '20 May 2026 · Chora',
       day1Sessions: [
@@ -367,16 +342,9 @@ export const en: Dictionary = {
             'Artemis Argyri (Panteion University) · Dimitris Gkartzonis (Panteion University) · Vasia Tsotsou (Panteion University) · Dimitris V. Vagianos (Panteion University) · Angeliki Alipranti (Panteion University)',
         },
       ],
-      extras: [
-        'Guided visit of the Panagia Evangelistria church (Chora, 20 May).',
-        'Guided visit of the Museum of Marble Crafts, with the support of the Piraeus Cultural Foundation (Pyrgos, 21 May).',
-        'Lunch at the Platia Cooperative (Pyrgos, 21 May).',
-        'Dialogue with local actors (Pyrgos, 21 May).',
-      ],
       links: [{ label: 'Symposium programme (PDF)', resource: 'symposium2026Programme' }],
     },
     athensCaption: 'Engraving after the programme cover — 21 May 2026 session day (Pyrgos, Tinos).',
-    tinosCaption: 'Engraving after the programme cover — 20 May 2026 session day (Chora, Tinos).',
   },
   partners: {
     title: 'Partners & Contributors',
@@ -403,8 +371,6 @@ export const en: Dictionary = {
         logo: 'protagoras',
       },
     ],
-    hierarchyNote:
-      'The role of each organisation reflects the acknowledgements published in the programme’s official documents (2025 synthesis report and 2026 programmes). The researchers who contributed to the events are listed in the “Contributors” section, which is distinct from institutional partnerships.',
     institutionalPartnersTitle: 'Institutional and academic partners',
     institutionalPartners: [
       { siteKey: 'oif', name: 'Organisation internationale de la Francophonie', note: 'Supporter of the 2026 conference' },
